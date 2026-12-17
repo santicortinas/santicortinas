@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Santiago Cortiñas, Frontend Developer Semi Senior (React), desarrollo de y con IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#132a46"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#7ee787"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <g fill="none" stroke="#58a6ff" stroke-opacity="0.12" stroke-width="1">
+    <path d="M820 0 L1200 260 M900 0 L1200 205 M980 0 L1200 150 M1060 0 L1200 95 M740 0 L1120 260 M660 0 L1040 260"/>
+  </g>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="96" font-size="22" fill="#8b949e" font-family="Consolas, 'Courier New', monospace">&lt;hola, soy /&gt;</text>
+    <text x="64" y="150" font-size="52" font-weight="700" fill="#f0f6fc">Santiago Cortiñas</text>
+    <rect x="64" y="168" width="96" height="4" rx="2" fill="url(#acc)"/>
+    <text x="64" y="210" font-size="24" fill="#c9d1d9">Frontend Developer Semi Senior (React) · Desarrollo de y con IA</text>
+  </g>
+</svg>
