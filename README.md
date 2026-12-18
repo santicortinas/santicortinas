@@ -21,7 +21,7 @@ Por mi cuenta desarrollo **aplicaciones full stack** con Next.js, TypeScript, No
 
 ## Proyecto destacado
 
-### [JiraKlone](https://github.com/corti126/jiraklone) · [ver demo](https://jiraklone.vercel.app)
+### [JiraKlone](https://github.com/santicortinas/jiraklone) · [ver demo](https://jiraklone.vercel.app)
 
 Gestor de proyectos estilo Jira, hecho de punta a punta:
 
