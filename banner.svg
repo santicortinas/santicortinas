@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Santiago Cortiñas, Frontend Developer Semi Senior (React), desarrollo de y con IA">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Santiago Cortiñas, Frontend Developer Semi Senior: React, Next.js, TypeScript, Node.js">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -17,6 +17,6 @@
     <text x="64" y="96" font-size="22" fill="#8b949e" font-family="Consolas, 'Courier New', monospace">&lt;hola, soy /&gt;</text>
     <text x="64" y="150" font-size="52" font-weight="700" fill="#f0f6fc">Santiago Cortiñas</text>
     <rect x="64" y="168" width="96" height="4" rx="2" fill="url(#acc)"/>
-    <text x="64" y="210" font-size="24" fill="#c9d1d9">Frontend Developer Semi Senior (React) · Desarrollo de y con IA</text>
+    <text x="64" y="210" font-size="24" fill="#c9d1d9">Frontend Developer Semi Senior · React · Next.js · TypeScript · Node.js</text>
   </g>
 </svg>

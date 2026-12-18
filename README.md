@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Santiago Cortiñas, Frontend Developer Semi Senior (React), desarrollo de y con IA" width="100%">
+  <img src="./banner.svg" alt="Santiago Cortiñas, Frontend Developer Semi Senior: React, Next.js, TypeScript, Node.js" width="100%">
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
 
 Desarrollador Frontend Semi Senior con **2 años de experiencia profesional en React y JavaScript**, trabajando 100% remoto. En **IT Patagonia** empecé como Trainee/Junior y llegué a Semi Senior desarrollando el portal interno de la empresa: carga de horas, licencias, novedades, facturas y documentación sensible, todo sobre un sistema de **roles con jerarquías**.
 
-Hoy me enfoco en el **desarrollo de software con y para IA**. Trabajo con agentes de programación (Claude Code, MCP) con un método de planificar, implementar por etapas, revisar y validar con tests, y con él construyo aplicaciones full stack completas.
+Por mi cuenta desarrollo **aplicaciones full stack** con Next.js, TypeScript, Node.js y PostgreSQL. Uso herramientas de IA en mi flujo de trabajo y me interesa construir aplicaciones que integren IA.
 
-- 🔭 Busco un puesto como **Frontend Developer (React)**, **Full Stack** o en **desarrollo de aplicaciones con IA**.
+- 🔭 Busco un puesto como **Frontend Developer (React)** o **Full Stack**.
 - 🎓 Estudio la Tecnicatura en Programación Informática en la UNSAM.
 - 🌎 Remoto, híbrido o presencial.
 
@@ -50,11 +50,6 @@ Gestor de proyectos estilo Jira, hecho de punta a punta:
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-**IA**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
 **Testing y herramientas**<br>
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -65,6 +60,11 @@ Gestor de proyectos estilo Jira, hecho de punta a punta:
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+**Herramientas de IA**<br>
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
 ---
 
 <details>
@@ -72,6 +72,6 @@ Gestor de proyectos estilo Jira, hecho de punta a punta:
 
 Mid-level Frontend Developer with **2 years of professional experience in React and JavaScript**, working fully remote. At IT Patagonia I grew from Trainee/Junior to Mid-Level, building the company's internal portal (timesheets, leave management, news, invoices and sensitive documents) on top of a hierarchical role-based access system.
 
-I now focus on **building software with and for AI**: I work with AI coding agents (Claude Code, MCP) and use them to build full-stack applications. Open to Frontend (React), Full Stack and AI application roles. English: B2.
+On my own I build **full-stack applications** with Next.js, TypeScript, Node.js and PostgreSQL. I use AI tools in my workflow and I'm interested in building applications that integrate AI. Open to Frontend (React) and Full Stack roles. English: B2.
 
 </details>
